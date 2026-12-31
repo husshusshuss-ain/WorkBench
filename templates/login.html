@@ -1,0 +1,31 @@
+
+{% extends "base.html" %}
+{% block title %}Login | WorkBench{% endblock %}
+
+{% block content %}
+<section class="form-panel narrow">
+    <p class="eyebrow">WELCOME TO WORKBENCH</p>
+    <h1>Sign in</h1>
+    <p class="muted">Use one of the demo accounts to explore the platform.</p>
+
+    <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required>
+
+        <button class="btn full" type="submit">Login</button>
+    </form>
+
+    <div class="demo-box">
+        <strong>Demo credentials</strong>
+        <p>Student: student@workbench.demo</p>
+        <p>Professional: professional@workbench.demo</p>
+        <p>Admin: admin@workbench.demo</p>
+        <p>Password: workbench123</p>
+    </div>
+</section>
+{% endblock %}

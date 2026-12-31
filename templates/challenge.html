@@ -1,0 +1,129 @@
+
+{% extends "base.html" %}
+{% block title %}{% if create_mode %}Publish Challenge{% else %}{{ item.title }}{% endif %} | WorkBench{% endblock %}
+
+{% block content %}
+
+{% if create_mode %}
+<section class="form-panel">
+    <p class="eyebrow">PROFESSIONAL WORKSPACE</p>
+    <h1>Publish a practical challenge</h1>
+    <p class="muted">Create a learning opportunity based on your professional experience.</p>
+
+    <form method="POST">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+        <label>Challenge title</label>
+        <input name="title" required placeholder="e.g. Build a responsive landing page">
+
+        <label>Technology / Category</label>
+        <input name="category" required placeholder="e.g. Web Development">
+
+        <label>Difficulty</label>
+        <select name="difficulty" required>
+            <option value="">Choose difficulty</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+        </select>
+
+        <label>Problem description</label>
+        <textarea name="description" required rows="4" placeholder="Describe the practical problem..."></textarea>
+
+        <label>Skills required (one per line)</label>
+        <textarea name="skills" required rows="4" placeholder="HTML&#10;CSS&#10;Responsive design"></textarea>
+
+        <label>Learning resources (one per line, include links)</label>
+        <textarea name="resources" required rows="5" placeholder="Resource name — https://example.com"></textarea>
+
+        <label>Expected deliverable</label>
+        <textarea name="deliverable" required rows="3" placeholder="What should students submit?"></textarea>
+
+        <label>Evaluation criteria (one per line)</label>
+        <textarea name="rubric" required rows="3" placeholder="Correctness&#10;Code quality&#10;Explanation"></textarea>
+
+        <label>Estimated time</label>
+        <input name="estimated_time" required placeholder="e.g. 2–3 hours">
+
+        <button class="btn" type="submit">Publish challenge</button>
+    </form>
+</section>
+
+{% else %}
+<section class="challenge-detail">
+    <a href="/" class="text-link">← Back to challenges</a>
+    <div class="detail-heading">
+        <span class="tag">{{ item.category }}</span>
+        <span class="difficulty">{{ item.difficulty }}</span>
+        <h1>{{ item.title }}</h1>
+        <p class="muted">Designed by {{ item.professional_name }} · {{ item.estimated_time }}</p>
+    </div>
+
+    <div class="detail-grid">
+        <div class="main-content">
+            <section class="panel">
+                <h2>The challenge</h2>
+                <p>{{ item.description }}</p>
+            </section>
+
+            <section class="panel">
+                <h2>Skills you need</h2>
+                <ul>
+                    {% for skill in item.skills.splitlines() %}
+                    <li>{{ skill }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+
+            <section class="panel">
+                <h2>Where to learn</h2>
+                <ul>
+                    {% for resource in item.resources.splitlines() %}
+                    <li>{{ resource }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+
+            <section class="panel">
+                <h2>What you need to submit</h2>
+                <p>{{ item.deliverable }}</p>
+            </section>
+
+            <section class="panel">
+                <h2>How your work will be evaluated</h2>
+                <ul>
+                    {% for criterion in item.rubric.splitlines() %}
+                    <li>{{ criterion }}</li>
+                    {% endfor %}
+                </ul>
+            </section>
+        </div>
+
+        <aside class="panel submission-panel">
+            <h2>Ready to try?</h2>
+            {% if current_role == 'student' %}
+                <form method="POST" action="{{ url_for('submit', challenge_id=item.id) }}">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+
+                    <label>Project link</label>
+                    <input type="url" name="work_link" required placeholder="https://...">
+
+                    <label>Explain your solution</label>
+                    <textarea name="explanation" rows="6" required placeholder="Explain what you built and what you learned..."></textarea>
+
+                    <button class="btn full" type="submit">Submit my work</button>
+                </form>
+                {% if previous %}
+                <p class="muted">Your latest submission: {{ previous.status }}</p>
+                {% endif %}
+            {% elif current_user %}
+                <p>You're logged in as a {{ current_role }}. Student accounts can submit solutions.</p>
+            {% else %}
+                <p>Log in as a student to attempt this challenge.</p>
+                <a class="btn full" href="/login">Login</a>
+            {% endif %}
+        </aside>
+    </div>
+</section>
+{% endif %}
+{% endblock %}

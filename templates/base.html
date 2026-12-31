@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}WorkBench{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<nav class="navbar">
+    <a class="brand" href="/">WorkBench<span>.</span></a>
+    <div class="navlinks">
+        <a href="/">Explore</a>
+        <a href="/docs">About</a>
+        {% if current_user %}
+            <a href="/dashboard">Dashboard</a>
+            {% if current_role == 'student' %}
+                <a href="/portfolio">Portfolio</a>
+            {% endif %}
+            {% if current_role in ['professional', 'admin'] %}
+                <a href="/professional/new">Publish</a>
+            {% endif %}
+            <a href="/logout">Logout</a>
+        {% else %}
+            <a href="/login">Login</a>
+        {% endif %}
+    </div>
+</nav>
+
+<main class="container">
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            {% for message in messages %}
+                <div class="notice">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    {% if error_title %}
+        <section class="panel">
+            <h1>{{ error_title }}</h1>
+            <p>{{ error_message }}</p>
+            <a class="btn" href="/">Go home</a>
+        </section>
+    {% else %}
+        {% block content %}{% endblock %}
+    {% endif %}
+</main>
+
+<footer>
+    <p>WorkBench · Learn it. Apply it. Prove it.</p>
+    <p>Hackathon demonstration platform. Sample challenges and accounts are fictional.</p>
+</footer>
+</body>
+</html>

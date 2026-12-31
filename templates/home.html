@@ -1,0 +1,48 @@
+
+{% extends "base.html" %}
+{% block title %}WorkBench | Explore Challenges{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">FROM LEARNING TO DOING</p>
+    <h1>Don't just learn skills.<br><span>Put them to work.</span></h1>
+    <p>Explore practical challenges designed around real-world problems.
+       Discover the skills you need, learn how to use them and show what you can do.</p>
+    <a class="btn" href="#challenges">Explore challenges ↓</a>
+</section>
+
+<section id="challenges" class="section">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">THE WORKBENCH LIBRARY</p>
+            <h2>Explore practical challenges</h2>
+        </div>
+        <span>{{ challenges|length }} challenges</span>
+    </div>
+
+    <div class="cards">
+        {% for item in challenges %}
+        <article class="challenge-card">
+            <div class="card-top">
+                <span class="tag">{{ item.category }}</span>
+                <span class="difficulty">{{ item.difficulty }}</span>
+            </div>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.description }}</p>
+            <p class="muted">By {{ item.professional_name }}</p>
+            <a class="text-link" href="{{ url_for('challenge', challenge_id=item.id) }}">
+                View challenge →
+            </a>
+        </article>
+        {% else %}
+        <p>No challenges published yet.</p>
+        {% endfor %}
+    </div>
+</section>
+
+<section class="bottom-banner">
+    <h2>Every skill starts with a challenge.</h2>
+    <p>Learn something new. Apply it to a practical problem. Build evidence of your abilities.</p>
+    <a class="btn light-btn" href="/login">Get started</a>
+</section>
+{% endblock %}
