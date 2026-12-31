@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}{{ error_title }} | WorkBench{% endblock %}{% block content %}<section class="empty-state error-state"><p class="eyebrow">WORKBENCH</p><h1>{{ error_title }}</h1><p>{{ error_message }}</p><a class="btn btn-primary" href="{{ url_for('home') }}">Back to explore</a></section>{% endblock %}

@@ -1,0 +1,498 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3400" height="3480" viewBox="0 0 3400 3480">
+<defs>
+ <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14283F"/><stop offset="1" stop-color="#243F5A"/></linearGradient>
+ <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4A261"/><stop offset="1" stop-color="#E8793F"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="7" stdDeviation="12" flood-color="#182B3D" flood-opacity=".08"/></filter>
+</defs>
+<rect width="100%" height="100%" fill="#EDEFEF"/>
+
+<text x="80" y="70" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#E8793F" letter-spacing="2">WORKBENCH  /  PRODUCT UI KIT</text>
+<text x="80" y="112" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="750" fill="#203247" >Practical experience for the next generation of CSE talent.</text>
+<text x="80" y="140" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="450" fill="#687783" >Figma-ready responsive concept • Desktop + mobile • cream / navy / warm orange</text>
+<rect x="80" y="190" width="1540" height="900" rx="22" fill="#F7F7F3" stroke="#D9DEDC" stroke-width="1" />
+<text x="106" y="224" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#203247" >01  /  EXPLORE HOME</text>
+<text x="106" y="247" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7B8790" >Primary discovery experience • domain-first and skill-first</text>
+<rect x="100" y="265" width="1500" height="66" rx="14" fill="#FFFFFF" />
+<text x="122" y="305" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="800" fill="#203247" >workbench</text>
+<rect x="275" y="284" width="78" height="27" rx="13" fill="#EAF0F3" />
+<text x="287" y="302" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#466175" >CSE ONLY</text>
+<text x="430" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="650" fill="#D96F3D" >Explore</text>
+<rect x="430" y="320" width="50" height="3" rx="2" fill="#E8793F" />
+<text x="530" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#64727D" >My workspace</text>
+<text x="670" y="305" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#64727D" >Portfolio</text>
+<rect x="1230" y="280" width="220" height="36" rx="9" fill="#F5F6F4" stroke="#E8EBE8" stroke-width="1" />
+<text x="1248" y="303" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#87929A" >⌕  Search skills, tasks...</text>
+<circle cx="1488" cy="298" r="17" fill="#F6E4D7"/>
+<text x="1483" y="303" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#A95C35" >FH</text>
+<text x="1522" y="303" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#34485A" >Farhana</text>
+<rect x="100" y="350" width="1500" height="245" rx="16" fill="url(#hero)" stroke="#20364D" stroke-width="1" filter="url(#shadow)"/>
+<text x="140" y="408" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="750" fill="#F2B184" letter-spacing="1.4">YOUR NEXT PRACTICAL BREAKTHROUGH STARTS HERE</text>
+<text x="140" y="460" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="750" fill="#FFFFFF" >Turn what you know into</text>
+<text x="140" y="504" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="750" fill="#FFFFFF" >work you can show.</text>
+<text x="140" y="540" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="450" fill="#D5DFE6" >Real-world inspired challenges. A few focused skills. Tangible proof of what you can do.</text>
+<rect x="140" y="560" width="560" height="0" rx="0" fill="none" />
+<rect x="140" y="564" width="610" height="0" rx="0" fill="none" />
+<rect x="140" y="560" width="620" height="0" rx="0" fill="none" />
+<rect x="140" y="565" width="700" height="0" rx="0" fill="none" />
+<rect x="140" y="556" width="620" height="0" rx="0" fill="none" />
+<circle cx="1380" cy="460" r="95" fill="#304B63"/>
+<circle cx="1380" cy="460" r="64" fill="#E98B55"/>
+<circle cx="1380" cy="460" r="35" fill="#F7E8DB"/>
+<text x="1310" y="466" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="800" fill="#203247" >BUILD</text>
+<rect x="140" y="555" width="740" height="0" rx="0" fill="none" />
+<rect x="140" y="562" width="640" height="0" rx="0" fill="none" />
+<text x="110" y="635" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="750" fill="#203247" >Find your next challenge</text>
+<rect x="110" y="652" width="850" height="48" rx="11" fill="#FFFFFF" stroke="#E1E6E3" stroke-width="1" />
+<text x="130" y="682" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="450" fill="#84919A" >⌕   Search a skill, tool or challenge — e.g. Figma, Python, SQL</text>
+<rect x="1000" y="662" width="125" height="27" rx="13" fill="#EAF0F3" />
+<text x="1012" y="680" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#486276" >Search by skill</text>
+<text x="110" y="745" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#7B8790" letter-spacing="1.4">EXPLORE CSE DOMAINS</text>
+<rect x="110" y="765" width="465" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="149" cy="809" r="22" fill="#EAF0F3"/>
+<text x="137" y="813" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B8663E" >01</text>
+<text x="185" y="804" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Cybersecurity</text>
+<text x="185" y="828" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Web security • Networks</text>
+<text x="530" y="816" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E8793F" >↗</text>
+<rect x="600" y="765" width="465" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="639" cy="809" r="22" fill="#FCE9DB"/>
+<text x="627" y="813" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B8663E" >02</text>
+<text x="675" y="804" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Software engineering</text>
+<text x="675" y="828" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Apps • APIs • Systems</text>
+<text x="1020" y="816" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E8793F" >↗</text>
+<rect x="1090" y="765" width="465" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="1129" cy="809" r="22" fill="#F1EDE7"/>
+<text x="1117" y="813" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B8663E" >03</text>
+<text x="1165" y="804" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >UI / UX design</text>
+<text x="1165" y="828" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Figma • Prototyping</text>
+<text x="1510" y="816" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E8793F" >↗</text>
+<rect x="110" y="877" width="465" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="149" cy="921" r="22" fill="#E9F0EA"/>
+<text x="137" y="925" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B8663E" >04</text>
+<text x="185" y="916" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Data &amp; AI</text>
+<text x="185" y="940" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Python • ML • Analytics</text>
+<text x="530" y="928" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E8793F" >↗</text>
+<rect x="600" y="877" width="465" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="639" cy="921" r="22" fill="#EAF0F3"/>
+<text x="627" y="925" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B8663E" >05</text>
+<text x="675" y="916" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Cloud &amp; DevOps</text>
+<text x="675" y="940" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Deploy • Automate</text>
+<text x="1020" y="928" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E8793F" >↗</text>
+<rect x="1090" y="877" width="465" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="1129" cy="921" r="22" fill="#FCE9DB"/>
+<text x="1117" y="925" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B8663E" >06</text>
+<text x="1165" y="916" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Networking</text>
+<text x="1165" y="940" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Protocols • Infrastructure</text>
+<text x="1510" y="928" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#E8793F" >↗</text>
+<rect x="1110" y="635" width="480" height="300" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1140" y="672" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#8A959C" letter-spacing="1">PICK UP WHERE YOU LEFT OFF</text>
+<text x="1140" y="705" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="750" fill="#203247" >Your next best step</text>
+<text x="1140" y="736" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#75828B" >Based on your recent activity</text>
+<rect x="1140" y="755" width="420" height="1" rx="0" fill="#E8EBE8" />
+<rect x="1140" y="775" width="112" height="27" rx="13" fill="#EAF1E9" />
+<text x="1152" y="793" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#47724F" >RECOMMENDED</text>
+<text x="1140" y="818" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Build a responsive dashboard</text>
+<text x="1140" y="842" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7B8790" >Practice layout systems and CSS grid.</text>
+<text x="1140" y="880" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#D96F3D" >View suggested challenge  →</text>
+<rect x="1110" y="955" width="480" height="92" rx="16" fill="#FFF9F3" stroke="#F3E2D4" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="1150" cy="1000" r="19" fill="#FCE2D0"/>
+<text x="1140" y="1005" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#C66A3A" >✦</text>
+<text x="1180" y="990" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="750" fill="#203247" >Ask WorkBench</text>
+<text x="1180" y="1013" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Find tasks, understand skills, get unstuck.</text>
+<text x="1535" y="1005" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#D96F3D" >↗</text>
+<rect x="1680" y="190" width="1640" height="900" rx="22" fill="#F7F7F3" stroke="#D9DEDC" stroke-width="1" />
+<text x="1706" y="224" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#203247" >02  /  STUDENT WORKSPACE</text>
+<text x="1706" y="247" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7B8790" >Progress, completed work, skills gained and contextual recommendations</text>
+<rect x="1700" y="265" width="205" height="790" rx="14" fill="#20364D" />
+<text x="1722" y="303" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" >workbench</text>
+<text x="1722" y="330" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#AAB9C5" letter-spacing="1.5">STUDENT SPACE</text>
+<rect x="1712" y="356" width="181" height="42" rx="9" fill="#314C64" />
+<text x="1727" y="382" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="650" fill="#FFFFFF" >●  Overview</text>
+<text x="1727" y="435" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  Explore challenges</text>
+<text x="1727" y="488" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  My submissions</text>
+<text x="1727" y="541" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  My portfolio</text>
+<text x="1727" y="594" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  Skills library</text>
+<line x1="1718" y1="955" x2="1887" y2="955" stroke="#496074" stroke-width="1"/>
+<text x="1727" y="988" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#C2CDD5" >⚙  Settings</text>
+<text x="1727" y="1021" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#C2CDD5" >↪  Sign out</text>
+<text x="1930" y="312" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="750" fill="#203247" >Good afternoon, Farhana 👋</text>
+<text x="1930" y="339" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="450" fill="#77848D" >Here’s your progress and what you can build next.</text>
+<rect x="2970" y="293" width="100" height="27" rx="13" fill="#EAF0F3" />
+<text x="2982" y="311" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#4D6679" >THIS WEEK</text>
+<rect x="1930" y="368" width="292" height="112" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1948" y="397" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" letter-spacing="1">ONGOING WORK</text>
+<text x="1948" y="441" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="750" fill="#203247" >03</text>
+<text x="2008" y="440" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64846B" >+ 1 this month</text>
+<rect x="2245" y="368" width="292" height="112" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2263" y="397" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" letter-spacing="1">COMPLETED</text>
+<text x="2263" y="441" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="750" fill="#203247" >08</text>
+<text x="2323" y="440" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64846B" >2 added recently</text>
+<rect x="2560" y="368" width="292" height="112" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2578" y="397" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" letter-spacing="1">SKILLS PRACTISED</text>
+<text x="2578" y="441" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="750" fill="#203247" >12</text>
+<text x="2638" y="440" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64846B" >+ 3 new skills</text>
+<rect x="2875" y="368" width="292" height="112" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2893" y="397" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" letter-spacing="1">PORTFOLIO VIEWS</text>
+<text x="2893" y="441" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="750" fill="#203247" >146</text>
+<text x="2953" y="440" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#64846B" >+ 18% this week</text>
+<rect x="1930" y="504" width="910" height="335" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1952" y="540" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="750" fill="#203247" >Ongoing challenges</text>
+<text x="1952" y="564" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7C8991" >Pick up where you left off.</text>
+<circle cx="1969" cy="607" r="16" fill="#F2E8DE"/>
+<text x="1963" y="611" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#A45D39" >1</text>
+<text x="1998" y="601" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#263B4E" >Build a responsive landing page</text>
+<text x="1998" y="622" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Web development</text>
+<rect x="2530" y="597" width="190" height="8" rx="4" fill="#EDF0ED" />
+<rect x="2530" y="597" width="136.8" height="8" rx="4" fill="#E8793F" />
+<text x="2735" y="605" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >72%</text>
+<text x="1998" y="645" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Continue challenge  →</text>
+<circle cx="1969" cy="683" r="16" fill="#F2E8DE"/>
+<text x="1963" y="687" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#A45D39" >2</text>
+<text x="1998" y="677" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#263B4E" >Analyse student performance data</text>
+<text x="1998" y="698" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Data analysis</text>
+<rect x="2530" y="673" width="190" height="8" rx="4" fill="#EDF0ED" />
+<rect x="2530" y="673" width="72.2" height="8" rx="4" fill="#638A91" />
+<text x="2735" y="681" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >38%</text>
+<text x="1998" y="721" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Continue challenge  →</text>
+<circle cx="1969" cy="759" r="16" fill="#F2E8DE"/>
+<text x="1963" y="763" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#A45D39" >3</text>
+<text x="1998" y="753" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#263B4E" >Security weakness review</text>
+<text x="1998" y="774" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Cybersecurity</text>
+<rect x="2530" y="749" width="190" height="8" rx="4" fill="#EDF0ED" />
+<rect x="2530" y="749" width="28.5" height="8" rx="4" fill="#D39A55" />
+<text x="2735" y="757" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >15%</text>
+<text x="1998" y="797" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Continue challenge  →</text>
+<rect x="2865" y="504" width="390" height="335" rx="16" fill="#FFF9F3" stroke="#F1E2D6" stroke-width="1" filter="url(#shadow)"/>
+<text x="2890" y="540" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B86B43" letter-spacing="1.2">YOUR NEXT STEP</text>
+<text x="2890" y="575" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="750" fill="#203247" >Learn JavaScript</text>
+<text x="2890" y="601" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7A858D" >A useful next skill for your web projects.</text>
+<rect x="2890" y="624" width="165" height="27" rx="13" fill="#FCE7D8" />
+<text x="2902" y="642" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#B85B2C" >SKILL RECOMMENDATION</text>
+<text x="2890" y="680" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#203247" >Why this fits</text>
+<text x="2890" y="704" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >You’ve practised HTML and CSS. JavaScript</text>
+<text x="2890" y="723" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >will help you make your interfaces interactive.</text>
+<text x="2890" y="780" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#D96F3D" >Explore a beginner challenge  →</text>
+<rect x="1930" y="865" width="650" height="220" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1952" y="902" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="750" fill="#203247" >Skills you’ve practised</text>
+<rect x="1952" y="920" width="105" height="27" rx="13" fill="#EAF0F3" />
+<text x="1964" y="938" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#49677A" >HTML</text>
+<rect x="2102" y="920" width="105" height="27" rx="13" fill="#FCE9DB" />
+<text x="2114" y="938" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#B85B2C" >CSS</text>
+<rect x="2252" y="920" width="105" height="27" rx="13" fill="#F1EDE7" />
+<text x="2264" y="938" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#80674D" >Figma</text>
+<rect x="1952" y="966" width="105" height="27" rx="13" fill="#E9F0EA" />
+<text x="1964" y="984" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#52765A" >Python</text>
+<rect x="2102" y="966" width="105" height="27" rx="13" fill="#EAF0F3" />
+<text x="2114" y="984" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#49677A" >SQL</text>
+<rect x="2252" y="966" width="105" height="27" rx="13" fill="#FCE9DB" />
+<text x="2264" y="984" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#B85B2C" >Git</text>
+<text x="1952" y="1042" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#D96F3D" >View skills library  →</text>
+<rect x="2605" y="865" width="650" height="220" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2628" y="902" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="750" fill="#203247" >Recently completed</text>
+<text x="2628" y="943" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="650" fill="#263B4E" >Designed a mobile app prototype</text>
+<text x="2628" y="965" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#7C8991" >UI / UX design  •  Reviewed</text>
+<rect x="3090" y="933" width="105" height="27" rx="13" fill="#E8F1E8" />
+<text x="3102" y="951" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#4F7956" >APPROVED</text>
+<line x1="2628" y1="984" x2="3225" y2="984" stroke="#E7E9E8" stroke-width="1"/>
+<text x="2628" y="1017" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="650" fill="#263B4E" >Created a Python data visualisation</text>
+<text x="2628" y="1039" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#7C8991" >Data analysis  •  Reviewed</text>
+<rect x="80" y="1140" width="1540" height="1050" rx="22" fill="#F7F7F3" stroke="#D9DEDC" stroke-width="1" />
+<text x="106" y="1174" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#203247" >03  /  CHALLENGE DETAIL</text>
+<text x="106" y="1197" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7B8790" >Structured task brief • skill prerequisites • learning path • evidence submission</text>
+<rect x="100" y="1215" width="1500" height="66" rx="14" fill="#FFFFFF" />
+<text x="122" y="1255" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="800" fill="#203247" >workbench</text>
+<rect x="275" y="1234" width="78" height="27" rx="13" fill="#EAF0F3" />
+<text x="287" y="1252" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#466175" >CSE ONLY</text>
+<text x="430" y="1255" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="650" fill="#D96F3D" >Explore</text>
+<rect x="430" y="1270" width="50" height="3" rx="2" fill="#E8793F" />
+<text x="530" y="1255" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#64727D" >My workspace</text>
+<text x="670" y="1255" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#64727D" >Portfolio</text>
+<rect x="1230" y="1230" width="220" height="36" rx="9" fill="#F5F6F4" stroke="#E8EBE8" stroke-width="1" />
+<text x="1248" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#87929A" >⌕  Search skills, tasks...</text>
+<circle cx="1488" cy="1248" r="17" fill="#F6E4D7"/>
+<text x="1483" y="1253" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#A95C35" >FH</text>
+<text x="1522" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#34485A" >Farhana</text>
+<text x="135" y="1320" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="650" fill="#D96F3D" >←  Back to challenges</text>
+<rect x="135" y="1355" width="82" height="27" rx="13" fill="#E9F0EA" />
+<text x="147" y="1373" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#52765A" >BEGINNER</text>
+<rect x="230" y="1355" width="112" height="27" rx="13" fill="#EAF0F3" />
+<text x="242" y="1373" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#49677A" >CYBERSECURITY</text>
+<text x="135" y="1417" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="780" fill="#203247" >Find the Security Weaknesses</text>
+<text x="135" y="1451" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="450" fill="#71808A" >Inspect a deliberately vulnerable demo website and explain how to fix its weaknesses.</text>
+<rect x="135" y="1490" width="900" height="610" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="165" y="1530" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#8A959C" letter-spacing="1.2">THE TASK</text>
+<text x="165" y="1565" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#203247" >You are given a deliberately vulnerable demo website.</text>
+<text x="165" y="1594" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="450" fill="#687984" >Identify its security weaknesses and explain how they could</text>
+<text x="165" y="1617" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="450" fill="#687984" >be fixed. Work only in the provided training environment.</text>
+<line x1="165" y1="1645" x2="1000" y2="1645" stroke="#E7E9E8" stroke-width="1"/>
+<text x="165" y="1680" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#8A959C" letter-spacing="1.2">SKILLS REQUIRED</text>
+<circle cx="178" cy="1714" r="5" fill="#E8793F"/>
+<text x="195" y="1719" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="550" fill="#344A5B" >HTTP request &amp; response basics</text>
+<circle cx="178" cy="1748" r="5" fill="#E8793F"/>
+<text x="195" y="1753" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="550" fill="#344A5B" >Basic web security concepts</text>
+<circle cx="178" cy="1782" r="5" fill="#E8793F"/>
+<text x="195" y="1787" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="550" fill="#344A5B" >Browser developer tools</text>
+<line x1="165" y1="1830" x2="1000" y2="1830" stroke="#E7E9E8" stroke-width="1"/>
+<text x="165" y="1865" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#8A959C" letter-spacing="1.2">LEARN BEFORE ATTEMPTING</text>
+<rect x="165" y="1885" width="36" height="27" rx="13" fill="#F2F1ED" />
+<text x="177" y="1903" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#788078" >01</text>
+<text x="220" y="1904" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="550" fill="#344A5B" >Understanding HTTP</text>
+<rect x="165" y="1927" width="36" height="27" rx="13" fill="#F2F1ED" />
+<text x="177" y="1945" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#788078" >02</text>
+<text x="220" y="1946" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="550" fill="#344A5B" >Introduction to common web vulnerabilities</text>
+<rect x="165" y="1969" width="36" height="27" rx="13" fill="#F2F1ED" />
+<text x="177" y="1987" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#788078" >03</text>
+<text x="220" y="1988" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="550" fill="#344A5B" >Browser developer tools</text>
+<rect x="1065" y="1490" width="500" height="275" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1095" y="1530" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#8A959C" letter-spacing="1.2">CHALLENGE OVERVIEW</text>
+<text x="1095" y="1578" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#203247" >2–3 hours</text>
+<text x="1095" y="1600" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#829098" >Estimated time</text>
+<line x1="1095" y1="1620" x2="1530" y2="1620" stroke="#E7E9E8" stroke-width="1"/>
+<text x="1095" y="1656" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#203247" >Beginner</text>
+<text x="1095" y="1678" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#829098" >Difficulty</text>
+<line x1="1095" y1="1695" x2="1530" y2="1695" stroke="#E7E9E8" stroke-width="1"/>
+<text x="1095" y="1731" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="650" fill="#203247" >Security testing fundamentals</text>
+<text x="1095" y="1751" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#829098" >Learning outcome</text>
+<rect x="1065" y="1785" width="500" height="315" rx="16" fill="#FFF9F3" stroke="#F1E2D6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1095" y="1825" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B86B43" letter-spacing="1.2">YOUR DELIVERABLE</text>
+<text x="1095" y="1863" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700" fill="#203247" >A concise security review report</text>
+<text x="1095" y="1890" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#75828B" >List each weakness, explain the risk and</text>
+<text x="1095" y="1910" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#75828B" >recommend a practical fix.</text>
+<rect x="1095" y="1945" width="430" height="48" rx="10" fill="url(#orange)" />
+<text x="1220" y="1975" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="750" fill="#FFFFFF" >Start this challenge  →</text>
+<text x="1095" y="2027" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" fill="#73818A" >Professional: Alex Morgan  •  Verified</text>
+<text x="1095" y="2057" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#B45E36" >Training-only environment. No real sites.</text>
+<text x="135" y="2140" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#8A959C" letter-spacing="1.2">REVIEW CRITERIA</text>
+<text x="340" y="2140" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#344A5B" >Accuracy</text>
+<text x="470" y="2140" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#D96F3D" >40%</text>
+<text x="590" y="2140" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#344A5B" >Risk explanation</text>
+<text x="720" y="2140" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#D96F3D" >30%</text>
+<text x="840" y="2140" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#344A5B" >Quality of fixes</text>
+<text x="970" y="2140" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#D96F3D" >30%</text>
+<rect x="1680" y="1140" width="1640" height="1050" rx="22" fill="#F7F7F3" stroke="#D9DEDC" stroke-width="1" />
+<text x="1706" y="1174" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#203247" >04  /  PROFESSIONAL CONSOLE</text>
+<text x="1706" y="1197" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7B8790" >Verified challenge creators • publish tasks • review work with transparent evaluation</text>
+<rect x="1700" y="1215" width="1600" height="66" rx="14" fill="#FFFFFF" />
+<text x="1722" y="1255" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="800" fill="#203247" >workbench</text>
+<rect x="1875" y="1234" width="78" height="27" rx="13" fill="#EAF0F3" />
+<text x="1887" y="1252" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#466175" >CSE ONLY</text>
+<text x="2030" y="1255" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#64727D" >Explore</text>
+<text x="2130" y="1255" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="650" fill="#D96F3D" >My workspace</text>
+<rect x="2130" y="1270" width="50" height="3" rx="2" fill="#E8793F" />
+<text x="2270" y="1255" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#64727D" >Portfolio</text>
+<rect x="2930" y="1230" width="220" height="36" rx="9" fill="#F5F6F4" stroke="#E8EBE8" stroke-width="1" />
+<text x="2948" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="400" fill="#87929A" >⌕  Search skills, tasks...</text>
+<circle cx="3188" cy="1248" r="17" fill="#F6E4D7"/>
+<text x="3183" y="1253" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#A95C35" >FH</text>
+<text x="3222" y="1253" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#34485A" >Farhana</text>
+<rect x="1700" y="1290" width="205" height="870" rx="14" fill="#20364D" />
+<text x="1722" y="1328" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800" fill="#FFFFFF" >workbench</text>
+<text x="1722" y="1355" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#AAB9C5" letter-spacing="1.5">STUDENT SPACE</text>
+<rect x="1712" y="1381" width="181" height="42" rx="9" fill="#314C64" />
+<text x="1727" y="1407" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="650" fill="#FFFFFF" >●  Overview</text>
+<text x="1727" y="1460" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  Explore challenges</text>
+<text x="1727" y="1513" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  My submissions</text>
+<text x="1727" y="1566" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  My portfolio</text>
+<text x="1727" y="1619" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#C2CDD5" >○  Skills library</text>
+<line x1="1718" y1="2060" x2="1887" y2="2060" stroke="#496074" stroke-width="1"/>
+<text x="1727" y="2093" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#C2CDD5" >⚙  Settings</text>
+<text x="1727" y="2126" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#C2CDD5" >↪  Sign out</text>
+<text x="1930" y="1338" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="750" fill="#203247" >Professional workspace</text>
+<text x="1930" y="1365" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#77848D" >Create meaningful practice opportunities and review student work.</text>
+<rect x="3015" y="1320" width="130" height="27" rx="13" fill="#E8F1E8" />
+<text x="3027" y="1338" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#4F7956" >VERIFIED PROFILE</text>
+<rect x="1930" y="1395" width="390" height="110" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1948" y="1425" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" >ACTIVE CHALLENGES</text>
+<text x="1948" y="1473" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="750" fill="#203247" >06</text>
+<text x="2020" y="1471" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" fill="#71808A" >Published by you</text>
+<rect x="2350" y="1395" width="390" height="110" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2368" y="1425" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" >SUBMISSIONS TO REVIEW</text>
+<text x="2368" y="1473" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="750" fill="#203247" >14</text>
+<text x="2440" y="1471" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" fill="#71808A" >Across your challenges</text>
+<rect x="2770" y="1395" width="390" height="110" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2788" y="1425" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" >STUDENTS REACHED</text>
+<text x="2788" y="1473" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="750" fill="#203247" >128</text>
+<text x="2860" y="1471" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" fill="#71808A" >Unique participants</text>
+<rect x="1930" y="1530" width="820" height="490" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1955" y="1568" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="750" fill="#203247" >Recent submissions</text>
+<text x="1955" y="1592" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#7C8991" >Review with a consistent rubric and actionable feedback.</text>
+<line x1="1955" y1="1616" x2="2725" y2="1616" stroke="#E7E9E8" stroke-width="1"/>
+<circle cx="1975" cy="1640" r="17" fill="#FCE9DB"/>
+<text x="1967" y="1644" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#A45D39" >M</text>
+<text x="2005" y="1637" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#263B4E" >Maya Rahman</text>
+<text x="2005" y="1658" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#7C8991" >Responsive landing page</text>
+<rect x="2480" y="1626" width="100" height="27" rx="13" fill="#FFF1E5" />
+<text x="2492" y="1644" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#B76A3D" >Needs review</text>
+<text x="2630" y="1645" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >—</text>
+<text x="2695" y="1645" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Review →</text>
+<line x1="1955" y1="1698" x2="2725" y2="1698" stroke="#E7E9E8" stroke-width="1"/>
+<circle cx="1975" cy="1722" r="17" fill="#EAF0F3"/>
+<text x="1967" y="1726" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#A45D39" >R</text>
+<text x="2005" y="1719" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#263B4E" >Rafi Ahmed</text>
+<text x="2005" y="1740" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#7C8991" >Python data analysis</text>
+<rect x="2480" y="1708" width="100" height="27" rx="13" fill="#E8F1E8" />
+<text x="2492" y="1726" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#4F7956" >Reviewed</text>
+<text x="2630" y="1727" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >86/100</text>
+<text x="2695" y="1727" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Review →</text>
+<line x1="1955" y1="1780" x2="2725" y2="1780" stroke="#E7E9E8" stroke-width="1"/>
+<circle cx="1975" cy="1804" r="17" fill="#E9F0EA"/>
+<text x="1967" y="1808" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#A45D39" >N</text>
+<text x="2005" y="1801" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#263B4E" >Nadia Islam</text>
+<text x="2005" y="1822" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#7C8991" >Security weakness report</text>
+<rect x="2480" y="1790" width="100" height="27" rx="13" fill="#FFF1E5" />
+<text x="2492" y="1808" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#B76A3D" >Needs review</text>
+<text x="2630" y="1809" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >—</text>
+<text x="2695" y="1809" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Review →</text>
+<line x1="1955" y1="1862" x2="2725" y2="1862" stroke="#E7E9E8" stroke-width="1"/>
+<circle cx="1975" cy="1886" r="17" fill="#F1EDE7"/>
+<text x="1967" y="1890" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#A45D39" >S</text>
+<text x="2005" y="1883" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#263B4E" >Samiul Karim</text>
+<text x="2005" y="1904" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#7C8991" >Mobile app prototype</text>
+<rect x="2480" y="1872" width="100" height="27" rx="13" fill="#E8F1E8" />
+<text x="2492" y="1890" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#4F7956" >Reviewed</text>
+<text x="2630" y="1891" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#526574" >92/100</text>
+<text x="2695" y="1891" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#D96F3D" >Review →</text>
+<rect x="2770" y="1530" width="480" height="300" rx="16" fill="#FFF9F3" stroke="#F1E2D6" stroke-width="1" filter="url(#shadow)"/>
+<text x="2800" y="1570" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#B86B43" letter-spacing="1.2">CREATE A CHALLENGE</text>
+<text x="2800" y="1610" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="750" fill="#203247" >Share a practical task</text>
+<text x="2800" y="1640" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#78858E" >Define a focused problem, the skills</text>
+<text x="2800" y="1660" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#78858E" >needed, resources and a clear deliverable.</text>
+<rect x="2800" y="1690" width="410" height="45" rx="9" fill="url(#orange)" />
+<text x="2915" y="1718" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="750" fill="#FFFFFF" >+  Publish challenge</text>
+<text x="2800" y="1770" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="550" fill="#5D7A61" >Your organisation verification is active.</text>
+<rect x="2770" y="1855" width="480" height="165" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="2800" y="1892" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="750" fill="#203247" >REVIEW STANDARD</text>
+<text x="2800" y="1920" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Use a clear rubric: task completion,</text>
+<text x="2800" y="1940" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >technical quality, reasoning and clarity.</text>
+<text x="2800" y="1984" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#D96F3D" >Feedback guide  →</text>
+<text x="80" y="2260" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#203247" >05  /  MOBILE RESPONSIVE SCREENS</text>
+<text x="80" y="2287" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="450" fill="#77848D" >Designed for quick discovery, progress checks and challenge access on the go.</text>
+<rect x="80" y="2310" width="390" height="1080" rx="28" fill="#F7F7F3" stroke="#CFD6D4" stroke-width="2" />
+<rect x="90" y="2320" width="370" height="1060" rx="22" fill="#F7F7F3" />
+<text x="108" y="2352" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#203247" >workbench</text>
+<circle cx="425" cy="2342" r="15" fill="#F6E4D7"/>
+<text x="419" y="2346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#A95C35" >FH</text>
+<line x1="100" y1="2375" x2="450" y2="2375" stroke="#E7E9E8" stroke-width="1"/>
+<text x="105" y="2415" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="750" fill="#203247" >Discover</text>
+<text x="105" y="2440" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#77848D" >Your next practical challenge is closer than you think.</text>
+<rect x="100" y="2470" width="350" height="190" rx="17" fill="url(#hero)" />
+<text x="120" y="2515" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#F2B184" >BUILD SKILLS.</text>
+<text x="120" y="2554" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="750" fill="#FFFFFF" >Make your skills</text>
+<text x="120" y="2583" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="750" fill="#FFFFFF" >count in the real world.</text>
+<text x="120" y="2628" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#D5DFE6" >Explore practical CSE challenges.</text>
+<rect x="100" y="2680" width="350" height="48" rx="10" fill="#FFFFFF" stroke="#E1E6E3" stroke-width="1" />
+<text x="116" y="2710" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#87929A" >⌕  Search Figma, Python, SQL...</text>
+<text x="105" y="2775" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="750" fill="#203247" >Explore domains</text>
+<rect x="100" y="2795" width="168" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="125" cy="2820" r="13" fill="#EAF0F3"/>
+<text x="115" y="2854" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#263B4E" >Cybersecurity</text>
+<text x="115" y="2872" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#D96F3D" >Explore →</text>
+<rect x="280" y="2795" width="168" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="305" cy="2820" r="13" fill="#FCE9DB"/>
+<text x="295" y="2854" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#263B4E" >Software engineering</text>
+<text x="295" y="2872" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#D96F3D" >Explore →</text>
+<rect x="100" y="2905" width="168" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="125" cy="2930" r="13" fill="#F1EDE7"/>
+<text x="115" y="2964" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#263B4E" >UI / UX design</text>
+<text x="115" y="2982" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#D96F3D" >Explore →</text>
+<rect x="280" y="2905" width="168" height="92" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<circle cx="305" cy="2930" r="13" fill="#E9F0EA"/>
+<text x="295" y="2964" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#263B4E" >Data &amp; AI</text>
+<text x="295" y="2982" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="600" fill="#D96F3D" >Explore →</text>
+<rect x="100" y="3030" width="350" height="125" rx="16" fill="#FFF9F3" stroke="#F1E2D6" stroke-width="1" filter="url(#shadow)"/>
+<text x="120" y="3065" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="750" fill="#203247" >✦  Ask WorkBench</text>
+<text x="120" y="3090" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >What can I build with Figma?</text>
+<rect x="120" y="3110" width="300" height="30" rx="8" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" />
+<text x="133" y="3130" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Ask anything...</text>
+<rect x="90" y="3310" width="370" height="60" rx="18" fill="#FFFFFF" />
+<text x="130" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#D96F3D" >Home</text>
+<text x="210" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Explore</text>
+<text x="305" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Workspace</text>
+<text x="400" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Profile</text>
+<rect x="520" y="2310" width="390" height="1080" rx="28" fill="#F7F7F3" stroke="#CFD6D4" stroke-width="2" />
+<rect x="530" y="2320" width="370" height="1060" rx="22" fill="#F7F7F3" />
+<text x="548" y="2352" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#203247" >workbench</text>
+<circle cx="865" cy="2342" r="15" fill="#F6E4D7"/>
+<text x="859" y="2346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#A95C35" >FH</text>
+<line x1="540" y1="2375" x2="890" y2="2375" stroke="#E7E9E8" stroke-width="1"/>
+<text x="545" y="2415" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="750" fill="#203247" >My workspace</text>
+<text x="545" y="2440" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#77848D" >Your progress, skills and next steps.</text>
+<text x="545" y="2480" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="750" fill="#203247" >Your progress</text>
+<rect x="540" y="2500" width="106" height="85" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="552" y="2530" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#87929A" >Ongoing</text>
+<text x="552" y="2568" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="750" fill="#203247" >3</text>
+<rect x="656" y="2500" width="106" height="85" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="668" y="2530" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#87929A" >Completed</text>
+<text x="668" y="2568" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="750" fill="#203247" >8</text>
+<rect x="772" y="2500" width="106" height="85" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="784" y="2530" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#87929A" >Skills</text>
+<text x="784" y="2568" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="750" fill="#203247" >12</text>
+<text x="545" y="2625" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="750" fill="#203247" >Continue working</text>
+<rect x="540" y="2650" width="350" height="125" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="558" y="2685" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#203247" >Responsive landing page</text>
+<text x="558" y="2707" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Web development</text>
+<rect x="558" y="2728" width="260" height="7" rx="4" fill="#EDF0ED" />
+<rect x="558" y="2728" width="187.2" height="7" rx="4" fill="#E8793F" />
+<text x="830" y="2735" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#526574" >72%</text>
+<rect x="540" y="2795" width="350" height="125" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="558" y="2830" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#203247" >Student data analysis</text>
+<text x="558" y="2852" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Data analysis</text>
+<rect x="558" y="2873" width="260" height="7" rx="4" fill="#EDF0ED" />
+<rect x="558" y="2873" width="98.8" height="7" rx="4" fill="#E8793F" />
+<text x="830" y="2880" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#526574" >38%</text>
+<rect x="540" y="2940" width="350" height="125" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="558" y="2975" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#203247" >Security review</text>
+<text x="558" y="2997" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#87929A" >Cybersecurity</text>
+<rect x="558" y="3018" width="260" height="7" rx="4" fill="#EDF0ED" />
+<rect x="558" y="3018" width="39.0" height="7" rx="4" fill="#E8793F" />
+<text x="830" y="3025" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="700" fill="#526574" >15%</text>
+<rect x="540" y="3110" width="350" height="150" rx="16" fill="#FFF9F3" stroke="#F1E2D6" stroke-width="1" filter="url(#shadow)"/>
+<text x="560" y="3147" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#B86B43" >Recommended next skill</text>
+<text x="560" y="3180" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="750" fill="#203247" >JavaScript</text>
+<text x="560" y="3210" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#78858E" >Build on your HTML + CSS practice.</text>
+<rect x="530" y="3310" width="370" height="60" rx="18" fill="#FFFFFF" />
+<text x="570" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Home</text>
+<text x="650" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Explore</text>
+<text x="745" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#D96F3D" >Workspace</text>
+<text x="840" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Profile</text>
+<rect x="960" y="2310" width="390" height="1080" rx="28" fill="#F7F7F3" stroke="#CFD6D4" stroke-width="2" />
+<rect x="970" y="2320" width="370" height="1060" rx="22" fill="#F7F7F3" />
+<text x="988" y="2352" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#203247" >workbench</text>
+<circle cx="1305" cy="2342" r="15" fill="#F6E4D7"/>
+<text x="1299" y="2346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="700" fill="#A95C35" >FH</text>
+<line x1="980" y1="2375" x2="1330" y2="2375" stroke="#E7E9E8" stroke-width="1"/>
+<text x="985" y="2415" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="750" fill="#203247" >Challenge</text>
+<text x="985" y="2440" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#77848D" >Understand the task before you begin.</text>
+<rect x="985" y="2470" width="80" height="27" rx="13" fill="#E9F0EA" />
+<text x="997" y="2488" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#52765A" >BEGINNER</text>
+<rect x="1075" y="2470" width="120" height="27" rx="13" fill="#EAF0F3" />
+<text x="1087" y="2488" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="650" fill="#49677A" >CYBERSECURITY</text>
+<text x="985" y="2535" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="750" fill="#203247" >Find the Security</text>
+<text x="985" y="2564" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="750" fill="#203247" >Weaknesses</text>
+<text x="985" y="2600" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="450" fill="#78858E" >Review a deliberately vulnerable demo site.</text>
+<rect x="980" y="2635" width="350" height="180" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1000" y="2670" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="750" fill="#89949B" >THE TASK</text>
+<text x="1000" y="2703" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#344A5B" >Identify security weaknesses and</text>
+<text x="1000" y="2724" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#344A5B" >explain how to fix them.</text>
+<text x="1000" y="2774" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="650" fill="#B45E36" >Training environment only.</text>
+<rect x="980" y="2830" width="350" height="190" rx="16" fill="#FFFFFF" stroke="#E8EAE8" stroke-width="1" filter="url(#shadow)"/>
+<text x="1000" y="2865" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="750" fill="#203247" >Skills required</text>
+<circle cx="1007" cy="2895" r="4" fill="#E8793F"/>
+<text x="1020" y="2900" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#344A5B" >HTTP basics</text>
+<circle cx="1007" cy="2929" r="4" fill="#E8793F"/>
+<text x="1020" y="2934" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#344A5B" >Web security concepts</text>
+<circle cx="1007" cy="2963" r="4" fill="#E8793F"/>
+<text x="1020" y="2968" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" fill="#344A5B" >Browser developer tools</text>
+<rect x="980" y="3035" width="350" height="210" rx="16" fill="#FFF9F3" stroke="#F1E2D6" stroke-width="1" filter="url(#shadow)"/>
+<text x="1000" y="3072" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="750" fill="#B86B43" >Your deliverable</text>
+<text x="1000" y="3105" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#203247" >A short security review report</text>
+<text x="1000" y="3134" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#78858E" >with findings and recommended fixes.</text>
+<rect x="1000" y="3175" width="310" height="42" rx="9" fill="url(#orange)" />
+<text x="1085" y="3201" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="750" fill="#FFFFFF" >Start challenge  →</text>
+<rect x="970" y="3310" width="370" height="60" rx="18" fill="#FFFFFF" />
+<text x="1010" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Home</text>
+<text x="1090" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Explore</text>
+<text x="1185" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Workspace</text>
+<text x="1280" y="3346" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="650" fill="#7C8991" >Profile</text>
+<text x="1450" y="3440" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#7A8790" letter-spacing="1.5">WORKBENCH  •  DESIGN CONCEPT  •  DESKTOP + MOBILE</text>
+<text x="1450" y="3462" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="450" fill="#8B969C" >Demo content and profiles are illustrative. Verification and AI features require backend integration.</text>
+</svg>

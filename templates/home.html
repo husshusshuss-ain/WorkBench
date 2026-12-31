@@ -1,48 +1,29 @@
-
 {% extends "base.html" %}
-{% block title %}WorkBench | Explore Challenges{% endblock %}
-
+{% block title %}WorkBench | Practical CSE challenges{% endblock %}
 {% block content %}
-<section class="hero">
-    <p class="eyebrow">FROM LEARNING TO DOING</p>
-    <h1>Don't just learn skills.<br><span>Put them to work.</span></h1>
-    <p>Explore practical challenges designed around real-world problems.
-       Discover the skills you need, learn how to use them and show what you can do.</p>
-    <a class="btn" href="#challenges">Explore challenges ↓</a>
+<section class="hero hero-home">
+  <div class="hero-copy"><p class="eyebrow">PRACTICAL EXPERIENCE FOR CSE STUDENTS</p><h1>Turn what you know into <em>work you can show.</em></h1><p class="hero-lead">Real-world inspired challenges. A few focused skills. Tangible proof of what you can do.</p>
+    <div class="hero-actions"><a class="btn btn-orange" href="#challenge-library">Explore challenges <span>↗</span></a><a class="btn btn-outline-light" href="{{ url_for('docs') }}">How WorkBench works</a></div>
+    <div class="hero-note"><span class="note-dot"></span> Built for Computer Science & Engineering students</div>
+  </div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">BUILD<br><small>YOUR PROOF</small></div><div class="float-card float-top">01 <b>Learn</b></div><div class="float-card float-bottom">02 <b>Build</b></div></div>
 </section>
-
-<section id="challenges" class="section">
-    <div class="section-heading">
-        <div>
-            <p class="eyebrow">THE WORKBENCH LIBRARY</p>
-            <h2>Explore practical challenges</h2>
-        </div>
-        <span>{{ challenges|length }} challenges</span>
-    </div>
-
-    <div class="cards">
-        {% for item in challenges %}
-        <article class="challenge-card">
-            <div class="card-top">
-                <span class="tag">{{ item.category }}</span>
-                <span class="difficulty">{{ item.difficulty }}</span>
-            </div>
-            <h3>{{ item.title }}</h3>
-            <p>{{ item.description }}</p>
-            <p class="muted">By {{ item.professional_name }}</p>
-            <a class="text-link" href="{{ url_for('challenge', challenge_id=item.id) }}">
-                View challenge →
-            </a>
-        </article>
-        {% else %}
-        <p>No challenges published yet.</p>
-        {% endfor %}
-    </div>
+<section class="search-section" id="challenge-library">
+  <div class="section-kicker">START WITH WHAT YOU KNOW</div><h2>Find your next challenge</h2><p class="muted">Search a skill, tool, topic or practical task — try Figma, Python, SQL or cybersecurity.</p>
+  <form class="search-bar" method="get" action="{{ url_for('home') }}"><span class="search-symbol">⌕</span><input name="q" value="{{ search_query }}" placeholder="Search skills, tools or challenges..." aria-label="Search challenges"><button class="btn btn-primary" type="submit">Search</button></form>
+  {% if selected_domain or search_query %}<div class="filter-state">Showing matches {% if selected_domain %}in {{ selected_domain }}{% endif %}{% if search_query %} for “{{ search_query }}”{% endif %} · <a href="{{ url_for('home') }}">Clear filters</a></div>{% endif %}
 </section>
-
-<section class="bottom-banner">
-    <h2>Every skill starts with a challenge.</h2>
-    <p>Learn something new. Apply it to a practical problem. Build evidence of your abilities.</p>
-    <a class="btn light-btn" href="/login">Get started</a>
+<section class="domain-section" id="domains"><div class="section-heading"><div><p class="eyebrow">EXPLORE CSE DOMAINS</p><h2>Choose a direction to explore</h2></div><span class="muted">Start with a domain or a skill</span></div>
+  <div class="domain-grid">
+    {% for name, sub, number in [('Cybersecurity','Web security · Networks','01'),('Software Engineering','Apps · APIs · Systems','02'),('UI/UX Design','Figma · Prototyping','03'),('Data Science','Python · Analytics','04'),('AI / Machine Learning','Models · Intelligent systems','05'),('Cloud & DevOps','Deploy · Automate','06'),('Networking','Protocols · Infrastructure','07'),('Databases','SQL · Data modelling','08')] %}
+    <a class="domain-card" href="{{ url_for('home', domain=name) }}"><span class="domain-number">{{ number }}</span><span><strong>{{ name }}</strong><small>{{ sub }}</small></span><b>↗</b></a>
+    {% endfor %}
+  </div>
 </section>
+<section class="library-section"><div class="section-heading"><div><p class="eyebrow">THE WORKBENCH LIBRARY</p><h2>{% if search_query or selected_domain %}Matching challenges{% else %}Practical challenges to try{% endif %}</h2></div><span class="muted">{{ challenges|length }} available</span></div>
+  <div class="challenge-grid">
+    {% for item in challenges %}<article class="challenge-card"><div class="card-meta"><span class="tag">{{ item.category }}</span><span class="difficulty">{{ item.difficulty }}</span></div><h3>{{ item.title }}</h3><p>{{ item.description }}</p><div class="skill-list">{% for skill in item.skills.splitlines()[:3] %}<span>{{ skill }}</span>{% endfor %}</div><div class="card-footer"><small>{{ item.estimated_time }} · Demo professional: {{ item.professional_name }}</small><a href="{{ url_for('challenge', challenge_id=item.id) }}">View challenge →</a></div></article>
+    {% else %}<div class="empty-state"><h3>No exact matches yet</h3><p>Try a broader skill or explore another CSE domain.</p><a href="{{ url_for('home') }}">View all challenges</a></div>{% endfor %}
+  </div>
+</section>
+<section class="guide-banner"><div><p class="eyebrow">NOT SURE WHAT TO BUILD?</p><h2>Start with one skill. Find a task that makes it useful.</h2><p>Each challenge explains the skills you need, what to learn next and what to submit.</p></div><a class="btn btn-orange" href="{{ url_for('docs') }}">See how it works ↗</a></section>
 {% endblock %}
