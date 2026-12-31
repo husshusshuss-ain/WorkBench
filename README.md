@@ -7,7 +7,7 @@
 Students learn programming languages, design tools, frameworks, and other technical skills, but knowing a skill does not necessarily mean knowing how to apply it. WorkBench bridges this gap by connecting students with practical challenges created by professionals, giving them opportunities to apply their existing knowledge, develop additional skills, and receive constructive feedback.
 
 <p align="center">
-  <strong>Learn by doing. Improve through feedback. Build through experience.</strong>
+  <strong>Your Skills Have Potential. WorkBench is the Place to Prove It.</strong>
 </p>
 
 ---
@@ -353,7 +353,7 @@ Detailed project documentation is available at:
 
 The documentation page provides additional information about the platform and its functionality.
 
-**Live Application:** [INSERT YOUR PUBLIC RENDER HTTPS URL]
+**Live Application:** https://workbench-qlpo.onrender.com
 
 **GitHub Repository:**  
 https://github.com/husshusshuss-ain/WorkBench
@@ -417,7 +417,7 @@ Third-party dependencies are listed in `requirements.txt`.
 
 ---
 
-## 👩‍💻 Team
+## 👩‍💻 Team - CORE3
 
 **Project:** WorkBench  
 **Hackathon:** SEU CS Spark'26
